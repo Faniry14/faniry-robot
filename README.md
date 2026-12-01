@@ -26,6 +26,7 @@ Keep your working copy under a different name (for example `Lambda.xlsm`): OA Ro
 | `FXC` | XLookup Color | Looks up values by fill color between two ranges. |
 | `FUC` | Unique Colors RGB Hex | Lists the unique fill colors of a range with RGB, hex and count. |
 | `FBAT` | Bataille | Adds a « Bataille » sheet to the active workbook: team A vs team B battle (Name, HP, Attack, who strikes first) pre-filled with sample data, 40-duel log written with readable LET formulas, and result. |
+| `FDOC` | Lambda Docs | Copies the « Lambda Docs » sheet (Name / Category / Description of the lambdas) into the active workbook. |
 
 ## LAMBDAs (243)
 
