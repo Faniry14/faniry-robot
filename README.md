@@ -25,6 +25,7 @@ Keep your working copy under a different name (for example `Lambda.xlsm`): OA Ro
 | `FHEX` | RGB Color In Hex | Writes the hex code of each selected cell's fill. |
 | `FXC` | XLookup Color | Looks up values by fill color between two ranges. |
 | `FUC` | Unique Colors RGB Hex | Lists the unique fill colors of a range with RGB, hex and count. |
+| `FBAT` | Bataille | Adds a « Simulateur » sheet to the active workbook: team A vs team B battle (Name, HP, Attack, who strikes first), 40-duel log and result. |
 
 ## LAMBDAs (243)
 
