@@ -17,13 +17,13 @@ Keep your working copy under a different name (for example `Lambda.xlsm`): OA Ro
 | Code | Command | What it does |
 |---|---|---|
 | `FIL` | Import My Lambdas | Copies all LAMBDAs of this collection into the active workbook. Same-named lambdas are updated; names the case already uses for something else are left alone. |
-| `FLS` | Create Level Sheet | Creates a LevelN sheet from the selected row (XLOOKUP on B2). |
+| `FLS` | Create Level Sheet | Creates a LevelN sheet from the selected Example row: headers linked by formula, example check (✔/✘), Run / Duplicate / Next Q buttons, no gridlines, frozen panes. |
 | `FDT` | Data Table VBA Simulation | Runs each value of B5:B into B2 and writes C4's result in column C. |
 | `FCC` | Turn Selected Cells Into Color Code | Writes each selected cell's fill color code into the cell. |
 | `FRC` | Replace Based On Color | With two areas selected, fills area 1 with the values of area 2 that share the same color. |
 | `FRGB` | RGB Color | Writes the RGB code of each selected cell's fill. |
 | `FHEX` | RGB Color In Hex | Writes the hex code of each selected cell's fill. |
-| `FXC` | XLookup Color | Looks up values by fill color between two ranges. |
+| `FXC` | XLookup Color | Looks up values by fill color between two ranges (fast version; select both areas with Ctrl to skip the prompts). |
 | `FUC` | Unique Colors RGB Hex | Lists the unique fill colors of a range with RGB, hex and count. |
 | `FBAT` | Bataille | Adds a « Bataille » sheet to the active workbook: team A vs team B battle (Name, HP, Attack, who strikes first) pre-filled with sample data, 40-duel log written with readable LET formulas, and result. |
 | `FDOC` | Lambda Doc | Copies the « Lambda Docs » sheet (Name / Category / Description of the lambdas) into the active workbook. |
