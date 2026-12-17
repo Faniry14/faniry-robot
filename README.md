@@ -17,8 +17,9 @@ Keep your working copy under a different name (for example `Lambda.xlsm`): OA Ro
 | Code | Command | What it does |
 |---|---|---|
 | `FIL` | Import My Lambdas | Copies all LAMBDAs of this collection into the active workbook. Same-named lambdas are updated; names the case already uses for something else are left alone. |
-| `FLS` | Create Level Sheet | Creates a LevelN sheet from the selected Example row: headers linked by formula, example check (✔/✘), Run / Duplicate / Next Q buttons, no gridlines, frozen panes. |
-| `FDT` | Data Table VBA Simulation | Runs each value of B5:B into B2 and writes C4's result in column C. |
+| `FNQ` | Next Level Sheet | From a Level sheet, creates the sheet of the next level (Level3 → Level4). |
+| `FLS` | Create Level Sheet | Creates a LevelN sheet from the selected Example row: headers linked by formula, example check in D3, answer cell C6 in green, games from B7, no gridlines, frozen panes. |
+| `FDT` | Data Table VBA Simulation | Runs each game of column B into the input cell and writes the answer in column C (Level sheet: B3 → C6, games from B7; old layout: B2 → C4, games from B5). |
 | `FCC` | Turn Selected Cells Into Color Code | Writes each selected cell's fill color code into the cell. |
 | `FRC` | Replace Based On Color | With two areas selected, fills area 1 with the values of area 2 that share the same color. |
 | `FRGB` | RGB Color | Writes the RGB code of each selected cell's fill. |
