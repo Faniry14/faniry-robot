@@ -17,8 +17,8 @@ Keep your working copy under a different name (for example `Lambda.xlsm`): OA Ro
 | Code | Command | What it does |
 |---|---|---|
 | `FIL` | Import My Lambdas | Copies all LAMBDAs of this collection into the active workbook. Same-named lambdas are updated; names the case already uses for something else are left alone. |
-| `FNQ` | Next Level Sheet | From a Level sheet, creates the sheet of the next level (Level3 → Level4). |
-| `FLS` | Create Level Sheet | Creates a LevelN sheet from the selected Example row: headers linked by formula, example check in D3, answer cell C6 in green, games from B7, no gridlines, frozen panes. |
+| `FNQ` | Next Level Sheet | From a level sheet, creates the empty sheet of the next level (L3 → L4). |
+| `FLS` | Create Level Sheet | Creates an LN sheet (L1, L2…) from the selected Example row: headers linked by formula, example check in D3, answer cell C6 in green, games from B7, no gridlines, frozen panes. |
 | `FDT` | Data Table VBA Simulation | Runs each game of column B into the input cell and writes the answer in column C (Level sheet: B3 → C6, games from B7; old layout: B2 → C4, games from B5). |
 | `FCC` | Turn Selected Cells Into Color Code | Writes each selected cell's fill color code into the cell. |
 | `FRC` | Replace Based On Color | With two areas selected, fills area 1 with the values of area 2 that share the same color. |
@@ -28,7 +28,7 @@ Keep your working copy under a different name (for example `Lambda.xlsm`): OA Ro
 | `FUC` | Unique Colors RGB Hex | Lists the unique fill colors of a range with RGB, hex and count. |
 | `FBAT` | Bataille | Adds a « Bataille » sheet to the active workbook: team A vs team B battle (Name, HP, Attack, who strikes first) pre-filled with sample data, 40-duel log written with readable LET formulas, and result. |
 | `FDOC` | Lambda Doc | Copies the « Lambda Docs » sheet (Name / Category / Description of the lambdas) into the active workbook. |
-| `FDUP` | Dupliquer Feuille | Duplicates the active sheet without creating duplicate LAMBDA names (sheet-level copies of workbook lambdas are removed and formulas re-linked). |
+| `FDUP` | Duplicate sheet to next level | Duplicates a level sheet with your model as the next level (L5 → L6): level read from the sheet name (else the games numbers), new example, linked headers and games from Case; the new sheet goes right after Case and the old one moves to the end. No duplicate LAMBDA names. |
 
 ## LAMBDAs (243)
 
