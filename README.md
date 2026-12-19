@@ -8,6 +8,20 @@ OA Robot command collection with Faniry's LAMBDAs and VBA macros.
 2. Type `+@` and add this file as a synchable GitHub command collection: `https://github.com/Faniry14/faniry-robot/blob/main/FaniryBot.xlsm` (the link to the file, not to the repository).
 3. Open the case workbook and run **Import My Lambdas** (`FIL`).
 
+### Other OA Robot collections (setup codes)
+
+In the OA Robot palette, type `+`, run **Enter Setup Code** and type the code (an activated OA Robot license is required). Codes from the *Getting Started With OA Robot* workbook:
+
+| Collection | Setup code | What it does |
+|---|---|---|
+| Lambda Robot (Advanced) | `NR42EW` | Create, edit and audit LAMBDAs (Generate Lambda Statement `gl`, Save Lambda `sl`…) |
+| Array Robot Volume 1 | `CK71QS` | Reshape, unpivot, deduplicate and aggregate arrays |
+| Text Robot Volume 1 | `FC27VT` | Format and clean text |
+| Format Robot Volume 1 | `VA78CV` | Number, text and fill formatting |
+| Getting Started | `PX89RJ` | Introductory collection (optional) |
+
+To update any collection: type `@`, right-click it and choose **Update To Latest Version**.
+
 ## Editing
 
 Keep your working copy under a different name (for example `Lambda.xlsm`): OA Robot keeps `FaniryBot.xlsm` open in the background, and Excel cannot open two workbooks with the same name. To publish a new version, copy your working file over `FaniryBot.xlsm` in File Explorer (not with Save As), then commit and push.
