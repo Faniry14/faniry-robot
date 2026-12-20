@@ -32,6 +32,7 @@ Keep your working copy under a different name (for example `Lambda.xlsm`): OA Ro
 |---|---|---|
 | `FIL` | Import My Lambdas | Copies all LAMBDAs of this collection into the active workbook. Same-named lambdas are updated; names the case already uses for something else are left alone. |
 | `FNQ` | Next Level Sheet | From a level sheet, creates the empty sheet of the next level (L3 → L4). |
+| `FPM` | Play Model | Builds a match model from I7: hypotheses (players, levels, minimum to win and lead per level), points table, LET calculations per level and summary tables (overwrites the cells it needs). |
 | `FLS` | Create Level Sheet | Creates an LN sheet (L1, L2…) from the selected Example row: headers linked by formula, example check in D3, answer cell C6 in green, games from B7, no gridlines, frozen panes; the level instructions from Case are pasted as a picture (image_LN) in H28; zoom 60%. |
 | `FDT` | Data Table VBA Simulation | Runs each game of column B into the input cell and writes the answer in column C (Level sheet: B3 → C6, games from B7; old layout: B2 → C4, games from B5). |
 | `FCC` | Turn Selected Cells Into Color Code | Writes each selected cell's fill color code into the cell. |
