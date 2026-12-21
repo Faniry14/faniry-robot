@@ -33,14 +33,14 @@ Keep your working copy under a different name (for example `Lambda.xlsm`): OA Ro
 | `FIL` | Import My Lambdas | Copies all LAMBDAs of this collection into the active workbook. Same-named lambdas are updated; names the case already uses for something else are left alone. |
 | `FNQ` | Next Level Sheet | From a level sheet, creates the empty sheet of the next level (L3 → L4). |
 | `FPM` | Play Model | Builds a match model from I7: assumptions (players, levels, null point label, minimum to win and required lead per level), points table, LET calculations per level, Match winner column and result, summary tables (overwrites the cells it needs). |
-| `FLS` | Create Level Sheet | Creates an LN sheet (L1, L2…) from the selected Example row: headers linked by formula, example check in D3, answer cell C6 in green, games from B7, no gridlines, frozen panes; the level instructions from Case are pasted as a picture (image_LN) in H28; zoom 60%. |
-| `FDT` | Data Table VBA Simulation | Runs each game of column B into the input cell and writes the answer in column C (Level sheet: B3 → C6, games from B7; old layout: B2 → C4, games from B5). |
+| `FLS` | Create Level Sheet | Asks the level number (e.g. 3) and creates its LN sheet right after the Case / Cas sheet (Example3 or Exemple3): linked headers, example check in D3, answer cell C6 in green, games from B7, no gridlines, frozen panes, instructions picture (image_LN) in H28, zoom 60%. |
+| `FDT` | Data Table VBA Simulation | On a level sheet, put the cursor on your final answer cell and run: C6 is linked to it, every game is calculated (B3 → C6) and the results C7:C.. are selected, ready to copy. |
 | `FCC` | Turn Selected Cells Into Color Code | Writes each selected cell's fill color code into the cell. |
 | `FRC` | Replace Based On Color | With two areas selected, fills area 1 with the values of area 2 that share the same color. |
 | `FRGB` | RGB Color | Writes the RGB code of each selected cell's fill. |
 | `FHEX` | RGB Color In Hex | Writes the hex code of each selected cell's fill. |
 | `FXC` | XLookup Color | Looks up values by fill color between two ranges (fast version; select both areas with Ctrl to skip the prompts). |
-| `FPC` | Paste Value With Similar Background Color | Copy a legend (values + fill colors), then run it: every cell of the sheet with the same fill color gets that value (fast: color blocks and row runs). |
+| `FPC` | Paste Value With Similar Background Color | Copy a legend (values + fill colors), then run it: every cell of the sheet with the same fill color gets that value (fast: color blocks, grouped writes, unchanged cells skipped). |
 | `FUC` | Unique Colors RGB Hex | Lists the unique fill colors of a range with RGB, hex and count. |
 | `FBAT` | Bataille | Adds a « Bataille » sheet to the active workbook: team A vs team B battle (Name, HP, Attack, who strikes first) pre-filled with sample data, 40-duel log written with readable LET formulas, and result. |
 | `FDOC` | Lambda Doc | Copies the « Lambda Docs » sheet (Name / Category / Description of the lambdas) into the active workbook. |
